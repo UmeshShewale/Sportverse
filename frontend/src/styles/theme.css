@@ -1,0 +1,23 @@
+.theme-dark {
+  --color-primary: #ffffff;      /* White */
+  --color-secondary: #8b5cf6;    /* Violet */
+  --color-accent: #3b82f6;       /* Blue */
+  --color-text: #334155;         /* Slate */
+  --color-background: #f8fafc;   /* Very light slate */
+  --color-surface: rgba(255, 255, 255, 0.2); /* Glassmorphism */
+  --color-border: rgba(255, 255, 255, 0.3);  /* White border */
+  --color-muted: #94a3b8;        /* Medium slate */
+  --color-highlight: #ec4899;     /* Pink */
+}
+
+.theme-light {
+  --color-primary: #ffffff;       /* White */
+  --color-secondary: #a855f7;     /* Purple */
+  --color-accent: #60a5fa;        /* Light blue */
+  --color-text: #475569;          /* Dark slate */
+  --color-background: #f8fafc;    /* Very light slate */
+  --color-surface: rgba(255, 255, 255, 0.2); /* Glassmorphism */
+  --color-border: rgba(255, 255, 255, 0.3);  /* White border */
+  --color-muted: #94a3b8;         /* Medium slate */
+  --color-highlight: #f472b6;     /* Light pink */
+}

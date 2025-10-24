@@ -1,0 +1,76 @@
+@keyframes fade-in-down {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes pulse-medium {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes pulse-fast {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.fade-in-down {
+  animation: fade-in-down 0.8s ease-out forwards;
+}
+
+.fade-in-up {
+  animation: fade-in-up 0.8s ease-out forwards;
+}
+
+.pulse-slow {
+  animation: pulse-slow 8s ease-in-out infinite;
+}
+
+.pulse-medium {
+  animation: pulse-medium 6s ease-in-out infinite;
+}
+
+.pulse-fast {
+  animation: pulse-fast 4s ease-in-out infinite;
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(168, 85, 247, 0.7);
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.5);
+}

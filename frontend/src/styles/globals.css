@@ -1,0 +1,320 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-lato text-slate-700;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-100/50;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gradient-to-b from-blue-400 via-indigo-400 to-purple-400 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gradient-to-b from-blue-500 via-indigo-500 to-purple-500;
+}
+
+/* Responsive Design Utilities */
+@layer utilities {
+  /* Mobile-first responsive text */
+  .text-responsive-xs {
+    @apply text-xs sm:text-sm md:text-base;
+  }
+  
+  .text-responsive-sm {
+    @apply text-sm sm:text-base md:text-lg;
+  }
+  
+  .text-responsive-base {
+    @apply text-base sm:text-lg md:text-xl;
+  }
+  
+  .text-responsive-lg {
+    @apply text-lg sm:text-xl md:text-2xl;
+  }
+  
+  .text-responsive-xl {
+    @apply text-xl sm:text-2xl md:text-3xl;
+  }
+  
+  .text-responsive-2xl {
+    @apply text-2xl sm:text-3xl md:text-4xl;
+  }
+  
+  .text-responsive-3xl {
+    @apply text-3xl sm:text-4xl md:text-5xl;
+  }
+  
+  .text-responsive-4xl {
+    @apply text-4xl sm:text-5xl md:text-6xl;
+  }
+  
+  /* Responsive spacing */
+  .p-responsive {
+    @apply p-4 sm:p-6 md:p-8;
+  }
+  
+  .px-responsive {
+    @apply px-4 sm:px-6 md:px-8;
+  }
+  
+  .py-responsive {
+    @apply py-4 sm:py-6 md:py-8;
+  }
+  
+  /* Responsive grid layouts */
+  .grid-responsive-1 {
+    @apply grid-cols-1;
+  }
+  
+  .grid-responsive-2 {
+    @apply grid-cols-1 sm:grid-cols-2;
+  }
+  
+  .grid-responsive-3 {
+    @apply grid-cols-1 sm:grid-cols-2 lg:grid-cols-3;
+  }
+  
+  .grid-responsive-4 {
+    @apply grid-cols-1 sm:grid-cols-2 lg:grid-cols-4;
+  }
+  
+  /* Touch-friendly buttons */
+  .btn-touch {
+    @apply min-h-[44px] min-w-[44px] px-4 py-3;
+  }
+  
+  /* Mobile-optimized cards */
+  .card-mobile {
+    @apply rounded-lg p-4 sm:p-6 border border-purple-600/20;
+  }
+  
+  /* Responsive container */
+  .container-responsive {
+    @apply container mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  /* Mobile navigation improvements */
+  .nav-mobile {
+    @apply fixed inset-0 z-50 bg-darkBlue-900/95 backdrop-blur-sm;
+  }
+  
+  .nav-mobile-content {
+    @apply flex flex-col h-full pt-20 pb-6 px-4;
+  }
+  
+  /* Responsive tables */
+  .table-responsive {
+    @apply overflow-x-auto;
+  }
+  
+  .table-mobile {
+    @apply min-w-full divide-y divide-gray-200;
+  }
+  
+  /* Mobile-optimized forms */
+  .form-mobile {
+    @apply w-full max-w-md mx-auto;
+  }
+  
+  .input-mobile {
+    @apply w-full px-4 py-3 text-base;
+  }
+  
+  /* Responsive images */
+  .img-responsive {
+    @apply w-full h-auto object-cover;
+  }
+  
+  .img-circle-responsive {
+    @apply w-20 h-20 sm:w-24 sm:h-24 md:w-32 md:h-32 rounded-full object-cover;
+  }
+  
+  /* Mobile-optimized modals */
+  .modal-mobile {
+    @apply fixed inset-0 z-50 flex items-center justify-center p-4;
+  }
+  
+  .modal-content-mobile {
+    @apply w-full max-w-md mx-auto bg-white rounded-lg shadow-xl;
+  }
+  
+  /* Responsive spacing utilities */
+  .space-responsive {
+    @apply space-y-4 sm:space-y-6 md:space-y-8;
+  }
+  
+  .gap-responsive {
+    @apply gap-4 sm:gap-6 md:gap-8;
+  }
+  
+  /* Mobile-optimized buttons */
+  .btn-mobile {
+    @apply w-full sm:w-auto px-6 py-3 text-base font-medium;
+  }
+  
+  /* Responsive typography */
+  .heading-responsive {
+    @apply text-2xl sm:text-3xl md:text-4xl font-bold;
+  }
+  
+  .subheading-responsive {
+    @apply text-lg sm:text-xl md:text-2xl font-semibold;
+  }
+  
+  /* Mobile-optimized navigation */
+  .nav-item-mobile {
+    @apply block w-full text-left px-4 py-3 text-base font-medium;
+  }
+  
+  /* Responsive dashboard layouts */
+  .dashboard-grid {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6;
+  }
+  
+  .dashboard-card {
+    @apply bg-darkBlue-800 rounded-xl p-4 sm:p-6 border border-purple-600/20;
+  }
+  
+  /* Mobile-optimized lists */
+  .list-mobile {
+    @apply space-y-2 sm:space-y-3;
+  }
+  
+  .list-item-mobile {
+    @apply p-3 sm:p-4 rounded-lg border border-purple-600/10;
+  }
+  
+  /* Responsive animations */
+  .animate-responsive {
+    @apply transition-all duration-300 ease-in-out;
+  }
+  
+  /* Mobile-optimized hover effects */
+  .hover-mobile {
+    @apply hover:scale-105 active:scale-95 transition-transform duration-200;
+  }
+  
+  /* Responsive shadows */
+  .shadow-responsive {
+    @apply shadow-lg sm:shadow-xl md:shadow-2xl;
+  }
+  
+  /* Mobile-optimized focus states */
+  .focus-mobile {
+    @apply focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2;
+  }
+}
+
+/* Mobile-specific optimizations */
+@media (max-width: 640px) {
+  /* Ensure touch targets are large enough */
+  button, a, input, select, textarea {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Optimize text for mobile reading */
+  p, span, div {
+    line-height: 1.6;
+  }
+  
+  /* Improve mobile navigation */
+  .mobile-nav-overlay {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+  }
+  
+  /* Mobile-optimized cards */
+  .mobile-card {
+    margin: 0.5rem;
+    border-radius: 0.75rem;
+  }
+  
+  /* Better mobile spacing */
+  .mobile-spacing {
+    padding: 1rem;
+    margin: 0.5rem;
+  }
+}
+
+/* Tablet optimizations */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .tablet-optimized {
+    padding: 1.5rem;
+  }
+  
+  .tablet-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}
+
+/* Desktop enhancements */
+@media (min-width: 1025px) {
+  .desktop-optimized {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .desktop-grid {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .retina-optimized {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-optimized {
+    background: white !important;
+    color: black !important;
+  }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Dark mode optimizations */
+@media (prefers-color-scheme: dark) {
+  .auto-dark {
+    background-color: #1a1a1a;
+    color: #ffffff;
+  }
+}
+
+/* Landscape mobile optimizations */
+@media (max-width: 640px) and (orientation: landscape) {
+  .landscape-optimized {
+    padding: 0.5rem;
+  }
+  
+  .landscape-nav {
+    position: relative;
+    height: auto;
+  }
+}
